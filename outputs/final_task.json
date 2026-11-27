@@ -1,0 +1,26 @@
+{
+    "task_id": "T-001",
+    "sender": "worker",
+    "receiver": "reviewer",
+    "objective": "Calculate sum and average",
+    "data": [
+        10,
+        20,
+        30
+    ],
+    "expected_output": "sum and average",
+    "status": "approved",
+    "result": {
+        "sum": 60,
+        "average": 20.0,
+        "worker": "worker"
+    },
+    "feedback": "Result is correct.",
+    "history": [
+        "Coordinator created task",
+        "Task handed off: coordinator -> worker",
+        "Worker completed task",
+        "Task handed off: worker -> reviewer",
+        "Reviewer approved result"
+    ]
+}
